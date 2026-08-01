@@ -1,7 +1,3 @@
-# Combined Documentation
-
-> This file consolidates all documents generated for Project 2 (AI-Powered Workforce Leave & Capacity Planning): full Phase 1-13 docs.
-
 ---
 
 # Project 2 - AI-Powered Workforce Leave & Capacity Planning (Phase 1-13 Docs)
